@@ -75,21 +75,15 @@ h1 {
 }
 
 h1::before {
-  content: '💀';
+  content: '';
   position: absolute;
-  top: -15px;
-  left: 10px;
-  font-size: 2rem;
-  opacity: 0.7;
-}
-
-h1::after {
-  content: '💀';
-  position: absolute;
-  top: -15px;
-  right: 10px;
-  font-size: 2rem;
-  opacity: 0.7;
+  top: -10px;
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  border: 2px solid rgba(255,255,255,0.1);
+  border-radius: 46px;
+  pointer-events: none;
 }
 
 nav {
@@ -105,20 +99,6 @@ nav a {
   padding: 0 15px;
   transition: color 0.3s, text-shadow 0.3s;
   position: relative;
-}
-
-nav a::before {
-  content: '👻';
-  position: absolute;
-  left: -20px;
-  top: 50%;
-  transform: translateY(-50%);
-  opacity: 0;
-  transition: opacity 0.3s;
-}
-
-nav a:hover::before {
-  opacity: 1;
 }
 
 nav a:hover {
