@@ -435,7 +435,6 @@ img:hover {
   background: rgba(255,255,255,0.08);
 }
 
-#tab-recs:checked ~ .tab-controls label[for="tab-recs"],
 #tab-reviews:checked ~ .tab-controls label[for="tab-reviews"],
 #tab-forum:checked ~ .tab-controls label[for="tab-forum"] {
   background: rgba(0,255,0,0.18);
@@ -456,7 +455,6 @@ img:hover {
   animation: fadeIn 0.32s ease;
 }
 
-#tab-recs:checked ~ .tab-panels #panel-recs,
 #tab-reviews:checked ~ .tab-panels #panel-reviews,
 #tab-forum:checked ~ .tab-panels #panel-forum {
   display: block;
