@@ -3,18 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nether.net (prototype)</title>
+  <title>Nether.net</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<h1 id="borderimg">Nether.net (prototype)</h1>
+<h1 id="borderimg">Nether.net</h1>
 
-<!-- Floating Skeleton GIFs -->
 <img src="https://i.pinimg.com/originals/a8/57/67/a857670557c3cdf3e7a05f7418d2310f.gif" alt="Dry bones dancing gif" class="right floating-img"> 
 <img src="https://i.pinimg.com/originals/a8/57/67/a857670557c3cdf3e7a05f7418d2310f.gif" alt="Dry bones dancing gif" class="left floating-img">
 
-<!-- Navigation Menu -->
 <nav>
   <a href="index.html" class="active">HOME</a> | 
   <a href="bestiary.html">BESTIARY</a> | 
@@ -22,6 +20,39 @@
   <a href="account.html">ACCOUNT</a> | 
   <a href="ja.html">日本語</a>
 </nav>
+
+<section class="hero-section">
+  <div class="hero-copy">
+    <span class="eyebrow">A haunted hub for horror, fantasy, and supernatural media</span>
+    <h2>Explore chilling stories, legendary creatures, and community discussion in one shadowy portal.</h2>
+    <p>Nether.net is a living media guide for dark film, myth, and supernatural art. Discover crafted recommendations, detailed lore, and shared experiences for every eerie taste.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="bestiary.html">Visit the Bestiary</a>
+      <a class="button" href="graveyard.html">Explore the Graveyard</a>
+      <a class="button" href="account.html">Open your account</a>
+    </div>
+  </div>
+
+  <div class="feature-grid">
+    <article class="feature-card">
+      <h3>Monster Lore</h3>
+      <p>Track creatures from haunted woods to abandoned cinemas, complete with hunt notes and weaknesses.</p>
+    </article>
+    <article class="feature-card">
+      <h3>Haunted Locations</h3>
+      <p>Collect eerie locations, ritual guides, and story fragments from the graveyard’s darkest corners.</p>
+    </article>
+    <article class="feature-card">
+      <h3>Community Threads</h3>
+      <p>Join discussions, share reviews, and post photos of media you love or the monsters you imagine.</p>
+    </article>
+  </div>
+</section>
+
+<section class="page-intro">
+  <h2 class="section-heading">What you can do on Nether.net</h2>
+  <p>From hunted beast entries to spectral archives and account-based collections, Nether.net is designed for fans who want more than a static recommendation list. Each page is built around a specific part of the experience, while the site as a whole stays tied to atmosphere and exploration.</p>
+</section>
 
 <section class="tabs">
   <input class="tab-toggle" type="radio" name="site-tabs" id="tab-recs" checked>
@@ -39,17 +70,18 @@
       <fieldset>
         <legend>Recommendations</legend>
         <div class="cards-grid">
-        <div class="card">
-          <h2>Spooky Picks</h2>
-          <p>Curated horror and dark fantasy media recommendations for your next late-night watch.</p>
-        </div>
-        <div class="card">
-          <h2>Retro Obscura</h2>
-          <p>Classic supernatural stories from film, TV, and books that fit the Nether.net mood.</p>
-        </div>
-        <div class="card">
-          <h2>New Releases</h2>
-          <p>Fresh recommendations as the board grows, including series, movies, and games.</p>
+          <div class="card">
+            <h2>Spooky Picks</h2>
+            <p>Dark films, eerie series, and atmospheric reads curated to keep the chills coming.</p>
+          </div>
+          <div class="card">
+            <h2>Genre Paths</h2>
+            <p>Navigate the supernatural, occult horror, and fantasy horror branches with guided suggestions.</p>
+          </div>
+          <div class="card">
+            <h2>New Discoveries</h2>
+            <p>Fresh entries and hidden gems added as you explore, hunt, and contribute to the site.</p>
+          </div>
         </div>
       </fieldset>
     </article>
@@ -58,17 +90,18 @@
       <fieldset>
         <legend>Reviews</legend>
         <div class="cards-grid">
-        <div class="card">
-          <h2>Featured Reviews</h2>
-          <p>User-written reviews for media, from cryptic thrillers to haunted epics.</p>
-        </div>
-        <div class="card">
-          <h2>Rating System</h2>
-          <p>Score your favorites, save updates, and compare top picks with other Nether visitors.</p>
-        </div>
-        <div class="card">
-          <h2>Review Threads</h2>
-          <p>Organize content by genre and discussion style for future board posts.</p>
+          <div class="card">
+            <h2>Featured Notes</h2>
+            <p>Capture your impressions of films, books, and creatures in short review cards.</p>
+          </div>
+          <div class="card">
+            <h2>Rankings</h2>
+            <p>Compare the most atmospheric stories and share what made them unforgettable.</p>
+          </div>
+          <div class="card">
+            <h2>Community Signals</h2>
+            <p>See what the Nether community loves most and what deserves a deeper revisit.</p>
+          </div>
         </div>
       </fieldset>
     </article>
@@ -76,7 +109,7 @@
     <article class="tab-panel" id="panel-forum">
       <fieldset>
         <legend>Discussion</legend>
-        <p>Discuss horror, fantasy, and supernatural media. Share recommendations, reviews, and photos of movies, shows, books, and games you're passionate about.</p>
+        <p>Exchange ideas about films, books, and monsters. Use the board to ask questions, share photos, and make new Nether connections.</p>
         <script src="https://utteranc.es/client.js"
                 repo="chillbertOwo/nethernet-alpha-.github.io"
                 issue-term="pathname"
@@ -88,15 +121,11 @@
   </div>
 </section>
 
-<!-- Main Text Content -->
 <div class="content-box">
-  <div class="welcome-msg">Welcome</div>
-  
- 
-  
- 
+  <div class="welcome-msg">Built for fans of the dark and uncanny</div>
+  <p class="description">Nether.net brings together stories, lore, and community discussion in one place. Start with the Bestiary to learn about creatures, dive into the Graveyard for ritual lore, and open your account to save your favorite finds.</p>
 </div>
 
-  <footer>Nether.net prototype • A dark media recommendation and discussion hub for horror, fantasy, and supernatural stories.</footer>
+<footer>Nether.net • Your dark media portal for monsters, myths, and shared hauntings.</footer>
 </body>
 </html>
