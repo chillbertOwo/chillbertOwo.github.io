@@ -28,6 +28,82 @@
   </div>
 </section>
 
+<section class="auth-section">
+  <div class="auth-panel">
+    <div class="auth-intro">
+      <h2>Sign in or create a new account</h2>
+      <p>Use your account to save favorites, join discussions, and unlock full Nether.net features.</p>
+    </div>
+
+    <div class="auth-grid">
+      <div>
+        <input class="auth-toggle" type="radio" name="auth-tab" id="auth-login" checked>
+        <input class="auth-toggle" type="radio" name="auth-tab" id="auth-signup">
+
+        <div class="auth-controls">
+          <label class="auth-label" for="auth-login">Sign In</label>
+          <label class="auth-label" for="auth-signup">Sign Up</label>
+        </div>
+
+        <div class="auth-panels">
+          <div class="auth-card" id="panel-auth-login">
+            <form class="auth-form" novalidate>
+              <fieldset>
+                <legend>Welcome back</legend>
+                <label for="login-email">Email Address</label>
+                <input type="email" id="login-email" placeholder="you@example.com" required>
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" placeholder="••••••••" required>
+
+                <div class="form-row split-row">
+                  <label class="checkbox-label"><input type="checkbox"> Remember me</label>
+                  <a href="#" class="small-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="button">Sign In</button>
+                <button type="button" class="button button-secondary guest-button">Continue as guest</button>
+              </fieldset>
+            </form>
+          </div>
+
+          <div class="auth-card" id="panel-auth-signup">
+            <form class="auth-form" novalidate>
+              <fieldset>
+                <legend>Create your account</legend>
+                <label for="signup-name">Username</label>
+                <input type="text" id="signup-name" placeholder="NetherExplorer" required>
+
+                <label for="signup-email">Email Address</label>
+                <input type="email" id="signup-email" placeholder="you@example.com" required>
+
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="••••••••" required>
+
+                <label for="signup-confirm">Confirm Password</label>
+                <input type="password" id="signup-confirm" placeholder="••••••••" required>
+
+                <button type="submit" class="button button-primary">Create Account</button>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <aside class="auth-side">
+        <h3>Why join Nether.net?</h3>
+        <ul>
+          <li>Save favorites, watchlists, and custom tags</li>
+          <li>Track reviews, drafts, and ratings</li>
+          <li>Build personalized horror and fantasy collections</li>
+          <li>Access future discussions, events, and community tools</li>
+        </ul>
+        <p class="auth-note">Already have an account? Use the Sign In tab. New here? Create your profile and start exploring the Nether.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <section class="tabs">
   <input class="tab-toggle" type="radio" name="site-tabs" id="tab-recs" checked>
   <input class="tab-toggle" type="radio" name="site-tabs" id="tab-reviews">
@@ -83,82 +159,15 @@
     <article class="tab-panel" id="panel-forum">
       <fieldset>
         <legend>Discussion</legend>
-        <div class="cards-grid">
-          <div class="card">
-            <h2>Inbox</h2>
-            <p>Future place for messages, invites, and community alerts on Nether.net.</p>
-          </div>
-          <div class="card">
-            <h2>Activity Feed</h2>
-            <p>Track your recent posts, replies, and media interactions in one place.</p>
-          </div>
-          <div class="card">
-            <h2>Account Tools</h2>
-            <p>Plan future settings for preferences, privacy, and login security.</p>
-          </div>
-        </div>
+        <p>Discuss account features, share profile ideas, and talk about Nether.net improvements. Post photos of your favorite setups or avatars.</p>
+        <script src="https://utteranc.es/client.js"
+                repo="chillbertOwo/nethernet-alpha-.github.io"
+                issue-term="pathname"
+                theme="github-light"
+                crossorigin="anonymous">
+        </script>
       </fieldset>
     </article>
-  </div>
-</section>
-
-<section class="auth-section">
-  <div class="auth-panel">
-    <div class="auth-intro">
-      <h2>Sign in or create a new account</h2>
-      <p>Use your account to save favorites, join discussions, and unlock full Nether.net features.</p>
-    </div>
-
-    <input class="auth-toggle" type="radio" name="auth-tab" id="auth-login" checked>
-    <input class="auth-toggle" type="radio" name="auth-tab" id="auth-signup">
-
-    <div class="auth-controls">
-      <label class="auth-label" for="auth-login">Sign In</label>
-      <label class="auth-label" for="auth-signup">Sign Up</label>
-    </div>
-
-    <div class="auth-panels">
-      <div class="auth-card" id="panel-auth-login">
-        <form class="auth-form" novalidate>
-          <fieldset>
-            <legend>Welcome back</legend>
-            <label for="login-email">Email Address</label>
-            <input type="email" id="login-email" placeholder="you@example.com" required>
-
-            <label for="login-password">Password</label>
-            <input type="password" id="login-password" placeholder="••••••••" required>
-
-            <div class="form-row split-row">
-              <label class="checkbox-label"><input type="checkbox"> Remember me</label>
-              <a href="#" class="small-link">Forgot password?</a>
-            </div>
-
-            <button type="submit" class="button">Sign In</button>
-          </fieldset>
-        </form>
-      </div>
-
-      <div class="auth-card" id="panel-auth-signup">
-        <form class="auth-form" novalidate>
-          <fieldset>
-            <legend>Create your account</legend>
-            <label for="signup-name">Username</label>
-            <input type="text" id="signup-name" placeholder="NetherExplorer" required>
-
-            <label for="signup-email">Email Address</label>
-            <input type="email" id="signup-email" placeholder="you@example.com" required>
-
-            <label for="signup-password">Password</label>
-            <input type="password" id="signup-password" placeholder="••••••••" required>
-
-            <label for="signup-confirm">Confirm Password</label>
-            <input type="password" id="signup-confirm" placeholder="••••••••" required>
-
-            <button type="submit" class="button button-primary">Create Account</button>
-          </fieldset>
-        </form>
-      </div>
-    </div>
   </div>
 </section>
 

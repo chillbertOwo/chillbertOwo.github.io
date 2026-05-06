@@ -324,6 +324,74 @@ img:hover {
 
 .auth-panels {
   display: grid;
+  gap: 1.5rem;
+}
+
+.auth-grid {
+  display: grid;
+  gap: 2rem;
+  width: 100%;
+}
+
+@media (min-width: 860px) {
+  .auth-grid {
+    grid-template-columns: minmax(320px, 1.6fr) minmax(220px, 1fr);
+    align-items: start;
+  }
+}
+
+.guest-button {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.16);
+  color: #d4e5d2;
+}
+
+.guest-button:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.auth-side {
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 24px;
+  padding: 1.5rem;
+}
+
+.auth-side h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #c7ffad;
+  font-size: 1.4rem;
+}
+
+.auth-side ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.auth-side li {
+  position: relative;
+  padding-left: 1.6rem;
+  color: #d9e0d7;
+  line-height: 1.6;
+}
+
+.auth-side li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  color: #7eff7a;
+  font-weight: 700;
+}
+
+.auth-note {
+  margin-top: 1.25rem;
+  color: #b9c8b3;
+  line-height: 1.7;
 }
 
 .auth-card {
@@ -467,6 +535,31 @@ img:hover {
   max-width: 900px;
   margin: 0 auto 2rem;
   padding: 0 1rem;
+}
+
+.jp-content.vertical-jp {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  -webkit-text-orientation: upright;
+  max-width: none;
+  white-space: normal;
+}
+
+.jp-content.vertical-jp .jp-section {
+  display: inline-block;
+  vertical-align: top;
+  width: 22rem;
+  margin: 0 1.5rem 1.5rem 0;
+}
+
+.jp-content.vertical-jp .jp-list li {
+  padding-left: 0;
+}
+
+.jp-content.vertical-jp .jp-list li::before {
+  position: static;
+  margin-right: 0.35rem;
+  display: inline-block;
 }
 
 .jp-section {
